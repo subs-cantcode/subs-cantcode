@@ -57,5 +57,6 @@ Open to freelance projects, collabs, or just talking data.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f1117?style=flat&logo=linkedin&logoColor=4d9fff)](https://www.linkedin.com/in/k-suban-sharathi-3b9a51384)
 [![Email](https://img.shields.io/badge/Email-0f1117?style=flat&logo=gmail&logoColor=ff4b4b)](mailto:subansharathi24@gmail.com)
-
+[![X](https://img.shields.io/badge/X-0f1117?style=flat&logo=linkedin&logoColor=4d9fff)](https://x.com/subankundesu)
+[![Threads](https://img.shields.io/badge/Threads-0f1117?style=flat&logo=gmail&logoColor=ff4b4b)](https://www.threads.com/@nabusaisunemployed)
 ---
