@@ -1,8 +1,8 @@
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
-│   SUBAN                                      subs-cantcode    │
-│   AI / ML · PRODUCT BUILDING · EXPERIMENTS                    │
+│   SUBAN                                      subs-cantcode   │
+│   AI / ML · PRODUCT BUILDING · EXPERIMENTS                   │
 │                                                              │
 │   Building things. Breaking things. Understanding how they   │
 │   work.                                                      │
